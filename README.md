@@ -17,7 +17,7 @@ Hands-on hardware security labs with the **ChipWhisperer-Lite**: power analysis,
 
 | # | Episode | What you'll do | Video |
 |---|---|---|---|
-| 1 | [Getting Started](EP1/) | Install ChipWhisperer on macOS, connect to the board, update the firmware and print the scope settings | Coming soon |
+| 1 | [Getting Started](EP1/) | Install ChipWhisperer on macOS, connect to the board, update the firmware and print the scope settings | https://youtu.be/Ij8EnCYkK0c |
 
 *New episodes are added as they're published.*
 
