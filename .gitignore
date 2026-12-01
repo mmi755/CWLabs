@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Captured traces and large data (keep the repo small)
+*.npy
+*.npz
+*.zarr/
