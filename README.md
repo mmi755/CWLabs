@@ -18,6 +18,7 @@ Hands-on hardware security labs with the **ChipWhisperer-Lite**: power analysis,
 | # | Episode | What you'll do | Video |
 |---|---|---|---|
 | 1 | [Getting Started](EP1/) | Install ChipWhisperer on macOS, connect to the board, update the firmware and print the scope settings | https://youtu.be/Ij8EnCYkK0c |
+| 2 | [Breaking AES-128 (CPA)](EP2/) | Recover a full AES-128 key from power traces with Correlation Power Analysis | Coming soon |
 
 *New episodes are added as they're published.*
 
@@ -25,7 +26,7 @@ Hands-on hardware security labs with the **ChipWhisperer-Lite**: power analysis,
 
 1. **Start with [Episode 1](EP1/).** It sets up everything the later episodes need.
 2. Each episode folder has:
-   - `README.md`: what the episode covers and any steps to run in Terminal
+   - `README.md`: what the episode covers, the firmware to build, and how the attack works
    - a numbered notebook (`.ipynb`): the steps to run in Jupyter
 3. Before opening any notebook, activate the environment from Episode 1:
 
@@ -38,9 +39,12 @@ Hands-on hardware security labs with the **ChipWhisperer-Lite**: power analysis,
 ```
 CWLabs/
 ├── README.md       ← you are here
-└── EP1/            ← Getting Started
+├── EP1/            ← Getting Started
+│   ├── README.md
+│   └── 01_Connect_and_Verify.ipynb
+└── EP2/            ← Breaking AES-128 (CPA)
     ├── README.md
-    └── 01_Connect_and_Verify.ipynb
+    └── 02_CPA_AES.ipynb
 ```
 
 ## Credits
