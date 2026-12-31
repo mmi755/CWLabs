@@ -64,12 +64,12 @@ A corrupted loop count means the glitch changed the control flow. The clean resu
 
 The glitch has no idea which instruction it hits, which is why you see a *spread* of wrong values rather than one. The security point is not the number — it's that one cheap, precisely timed electrical disturbance made the CPU do something other than what the code says. On a real device, that same "skip or corrupt one instruction" is how an attacker skips `if (signature_valid)` at boot or `if (password_ok)` at login.
 
-### Speed and noise tips (in the notebook)
+### Speed and noise tips
 - A crashed attempt makes the capture wait for a trigger that never comes, so set `scope.adc.timeout = 0.5` before the sweep — crashed tries then fail fast instead of waiting ~2s each.
 - Skip `width == 0` / `offset == 0` (a zero-width glitch does nothing and spams reconfig warnings).
 - To silence ChipWhisperer's per-attempt crash logging during a clean recording, lower its loggers to `CRITICAL`.
 
-## Defenses (standards hook)
+## Defenses
 
 - **Redundant checks** — verify critical comparisons 2–3×; one glitch can't corrupt them all.
 - **Random delays** — move the sensitive instruction in time so it can't be aimed at.
