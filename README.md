@@ -19,6 +19,7 @@ Hands-on hardware security labs with the **ChipWhisperer-Lite**: power analysis,
 |---|---|---|---|
 | 1 | [Getting Started](EP1/) | Install ChipWhisperer on macOS, connect to the board, update the firmware and print the scope settings | https://youtu.be/Ij8EnCYkK0c |
 | 2 | [Breaking AES-128 (CPA)](EP2/) | Recover a full AES-128 key from power traces with Correlation Power Analysis | Coming soon |
+| 3 | [Fault Injection](EP3/) | Clock-glitch a running loop to corrupt it, and map the exploitable glitch settings | Coming soon |
 
 *New episodes are added as they're published.*
 
@@ -42,9 +43,12 @@ CWLabs/
 ├── EP1/            ← Getting Started
 │   ├── README.md
 │   └── 01_Connect_and_Verify.ipynb
-└── EP2/            ← Breaking AES-128 (CPA)
+├── EP2/            ← Breaking AES-128 (CPA)
+│   ├── README.md
+│   └── 02_CPA_AES.ipynb
+└── EP3/            ← Fault Injection
     ├── README.md
-    └── 02_CPA_AES.ipynb
+    └── 03_Glitch_Fault_Injection.ipynb
 ```
 
 ## Credits
